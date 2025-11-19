@@ -30,7 +30,7 @@ const GameConfig = {
       yield: 10
     },
     corn: {
-      name: "Corn", // This is still named corn but it produces wheat resource
+      name: "Corn",
       emoji: "🌽",
       cost: 8,
       turnsTillHarvest: 4,
